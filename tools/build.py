@@ -30,7 +30,7 @@ copy('README.md', 'usr/share/doc/darksec-chat/README.md')
 (stage / 'DEBIAN/control').write_text(f'''Package: darksec-chat
 Version: {meta['version']}
 Architecture: arm64
-Maintainer: DarkSec <darkLabz001@users.noreply.github.com>
+Maintainer: DarkSec <sinXne0@users.noreply.github.com>
 Section: net
 Priority: optional
 Depends: python3 (>= 3.9), python3-pil, python3-evdev, fonts-dejavu-core, ca-certificates
